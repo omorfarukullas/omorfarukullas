@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 24" role="presentation">
+<style>.p{animation:go 6s ease-in-out infinite alternate}@keyframes go{to{transform:translateX(1060px)}}@media (prefers-reduced-motion:reduce){.p{animation:none}}</style>
+<path d="M0 12H1200" stroke="#0E9FB8" stroke-opacity=".4"/>
+<path d="M1 5V19M1199 5V19" stroke="#0E9FB8" stroke-width="2"/>
+<rect class="p" x="10" y="10" width="120" height="4" rx="2" fill="#0E9FB8"/>
+</svg>
